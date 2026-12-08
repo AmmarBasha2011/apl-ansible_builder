@@ -1,0 +1,20 @@
+{
+  "name": "ansible_builder",
+  "package": "ansible-builder",
+  "version": "1.0.0",
+  "title": "مكتبة ansible_builder — مكتبة ansible_builder للغة APL للغة APL",
+  "description": "مكتبة ansible_builder للغة APL. كلمات عربية للغة APL تلف حزمة ansible_builder.",
+  "entry": "ansible_builder_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ansible-builder"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ansible_builder"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ansible_builder"
+}
